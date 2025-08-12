@@ -1,0 +1,51 @@
+EmployeeID,Name,Age,Department,JobRole,MonthlyIncome,YearsAtCompany,YearsInCurrentRole,Education,PerformanceRating,WorkLifeBalance,OverTime,Attrition
+E1000,Employee_1,38,Sales,Developer,57814,14,8,Masters,1,4,Yes,No
+E1001,Employee_2,49,HR,Manager,34303,15,10,Bachelors,4,4,No,Yes
+E1002,Employee_3,24,Finance,Executive,91577,15,5,Bachelors,5,1,No,No
+E1003,Employee_4,24,IT,Manager,94866,12,15,Bachelors,1,4,No,Yes
+E1004,Employee_5,48,Finance,Consultant,82743,12,3,High School,3,1,Yes,No
+E1005,Employee_6,40,Finance,Analyst,68680,13,12,Bachelors,1,4,Yes,No
+E1006,Employee_7,47,Marketing,Manager,94305,12,12,High School,3,2,Yes,No
+E1007,Employee_8,54,IT,Developer,27173,5,0,Bachelors,3,3,No,Yes
+E1008,Employee_9,40,HR,Consultant,87779,16,1,PhD,4,4,No,No
+E1009,Employee_10,28,Marketing,Analyst,118803,11,0,Bachelors,4,2,No,No
+E1010,Employee_11,37,HR,Consultant,62552,19,5,Masters,5,3,Yes,No
+E1011,Employee_12,54,Finance,Consultant,126853,11,5,Masters,3,4,No,No
+E1012,Employee_13,26,Marketing,Manager,55323,9,1,PhD,3,2,Yes,Yes
+E1013,Employee_14,33,HR,Consultant,67883,15,14,Masters,5,1,Yes,No
+E1014,Employee_15,35,Marketing,Manager,48608,1,4,Bachelors,5,1,No,No
+E1015,Employee_16,51,IT,Manager,81206,6,1,High School,4,4,Yes,Yes
+E1016,Employee_17,25,Marketing,Executive,96594,3,9,Masters,4,2,Yes,Yes
+E1017,Employee_18,25,Marketing,Executive,52587,16,2,Bachelors,5,1,No,No
+E1018,Employee_19,56,IT,Developer,72815,4,11,PhD,5,1,No,Yes
+E1019,Employee_20,51,Marketing,Executive,43265,17,5,High School,2,2,Yes,Yes
+E1020,Employee_21,39,Marketing,Consultant,92701,13,15,PhD,5,2,Yes,Yes
+E1021,Employee_22,42,Sales,Consultant,132936,18,8,PhD,5,1,No,Yes
+E1022,Employee_23,57,Marketing,Manager,123611,9,7,High School,2,1,No,No
+E1023,Employee_24,56,IT,Consultant,82409,15,2,High School,5,2,No,No
+E1024,Employee_25,58,Finance,Developer,65884,14,13,PhD,2,2,No,No
+E1025,Employee_26,29,Sales,Manager,94025,15,6,Masters,2,2,Yes,Yes
+E1026,Employee_27,28,Sales,Manager,48789,11,0,Masters,3,2,No,Yes
+E1027,Employee_28,28,Sales,Developer,96734,18,15,PhD,2,3,No,Yes
+E1028,Employee_29,39,IT,Executive,128650,0,5,Bachelors,2,2,Yes,No
+E1029,Employee_30,59,Finance,Manager,88896,7,3,Masters,5,4,Yes,No
+E1030,Employee_31,40,Sales,Executive,143135,8,3,Masters,1,1,Yes,Yes
+E1031,Employee_32,59,IT,Analyst,46870,12,15,High School,4,4,No,Yes
+E1032,Employee_33,27,Marketing,Executive,128642,6,15,Masters,1,4,No,No
+E1033,Employee_34,35,IT,Manager,75614,19,5,Masters,5,1,Yes,Yes
+E1034,Employee_35,30,Finance,Manager,28070,13,9,PhD,1,2,No,No
+E1035,Employee_36,28,Sales,Consultant,100974,16,11,High School,3,2,No,Yes
+E1036,Employee_37,24,Marketing,Manager,149894,8,3,High School,2,3,Yes,No
+E1037,Employee_38,26,Marketing,Analyst,117982,2,4,High School,3,1,No,Yes
+E1038,Employee_39,24,IT,Analyst,26118,6,5,Masters,3,2,Yes,No
+E1039,Employee_40,32,Marketing,Consultant,139523,13,4,PhD,2,3,No,Yes
+E1040,Employee_41,40,Marketing,Manager,74387,10,2,High School,4,1,No,Yes
+E1041,Employee_42,50,IT,Executive,69064,6,8,Bachelors,1,2,Yes,No
+E1042,Employee_43,53,Sales,Consultant,86277,16,0,Bachelors,1,4,No,No
+E1043,Employee_44,31,Marketing,Manager,51314,9,10,PhD,5,2,No,Yes
+E1044,Employee_45,42,Marketing,Analyst,34688,12,0,PhD,5,2,No,Yes
+E1045,Employee_46,39,Finance,Developer,134714,1,5,Bachelors,4,1,Yes,Yes
+E1046,Employee_47,34,HR,Consultant,39506,11,1,Bachelors,5,2,Yes,Yes
+E1047,Employee_48,59,IT,Consultant,67564,4,14,Bachelors,3,1,No,No
+E1048,Employee_49,53,Sales,Developer,108613,1,6,PhD,5,1,No,Yes
+E1049,Employee_50,30,Finance,Manager,84546,5,3,Bachelors,4,4,Yes,Yes
